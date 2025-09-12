@@ -86,6 +86,7 @@ div.blue {
 .blue h2,
 .blue p {
     color: #c4c4c4;
+    text-align: left;
 }
 
 /* Style the yellow div*/
