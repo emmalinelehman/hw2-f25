@@ -96,9 +96,9 @@ div.yellow {
 div.green {
     background-color: #008500;
     text-align: left;
-    margin-right: 50px;
     border-right: 5px solid #ffffff;
     border-top: 2px solid #ffffff;
+    margin-right: 50px;
 }
 
 /* Style the default footer elements with a gradient background */
