@@ -83,8 +83,8 @@ div.blue {
 }
 
 /*style the heading text and paragraph in the blue class*/
-.blue h2,
-.blue p {
+.blue > h2,
+.blue > p {
     color: #c4c4c4;
     text-align: left;
 }
